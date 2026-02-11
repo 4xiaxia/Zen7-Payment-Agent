@@ -17,7 +17,7 @@ ckzg==2.1.4
 click==8.2.1
 cloudpickle==3.1.1
 colorama==0.4.6
-cryptography==45.0.7
+cryptography==46.0.5
 cytoolz==1.0.1
 dnspython==2.8.0
 docstring-parser==0.17.0
